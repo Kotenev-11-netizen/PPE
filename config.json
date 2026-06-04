@@ -1,0 +1,21 @@
+{
+  "camera_sources": ["webcam:0"],
+  "webcam_width": 1280,
+  "webcam_height": 720,
+  "required_ppe": ["helmet", "vest"],
+  "confidence_threshold": 0.5,
+  "iou_threshold": 0.3,
+  "model_path": "models/best.pt",
+  "fallback_model": "yolov8n.pt",
+  "email_settings": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "username": "",
+    "password": "",
+    "receiver": ""
+  },
+  "screenshots_folder": "screenshots",
+  "reconnect_interval_sec": 5,
+  "min_frame_width": 320,
+  "min_frame_height": 240
+}

@@ -1,0 +1,12 @@
+# PPE Detection System — Python 3.10+
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+opencv-python>=4.5.0
+numpy>=1.23.0
+PyQt5>=5.15.0
+# sqlite3 and smtplib are part of the Python standard library
+
+# Optional: development / training
+# pytest>=7.0.0
+# pyyaml>=6.0

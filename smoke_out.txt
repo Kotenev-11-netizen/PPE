@@ -1,0 +1,6 @@
+start
+config ok
+detector imported
+2026-05-30 23:13:07 | WARNING  | core.detector | Fine-tuned model not found at models\best.pt. Using fallback yolov8n.pt. Train with train.py and place best.pt in models/.
+2026-05-30 23:13:07 | INFO     | core.detector | YOLO model loaded on device: cpu
+detector loaded
